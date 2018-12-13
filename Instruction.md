@@ -9,4 +9,6 @@ and the Packet class to perform different things according to the packet.
 this is also open source.
 We have added an asynchronous socket handling method to the game source.
 In addition, we added the task of sending and receiving packets by connecting to a server made with Linux.
+
 ![](https://github.com/Kaiose/OpenSoft/blob/master/ClassDiagram.png)
+it would be little different(it was made early day and we have chaged a structure of this project)
