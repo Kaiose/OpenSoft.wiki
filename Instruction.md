@@ -13,5 +13,5 @@ In addition, we added the task of sending and receiving packets by connecting to
 ![](https://github.com/Kaiose/OpenSoft/blob/master/ClassDiagram.png)
 it would be little different(it was made early day and we have chaged a structure of this project)
 
-![](https://github.com/diligentStudent/OpenSoft.git)
+![](https://github.com/Kaiose/OpenSoft/blob/master/exampleModel.PNG)
 This is a picture we are demonstrating!!!!
