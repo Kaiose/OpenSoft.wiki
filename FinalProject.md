@@ -8,4 +8,4 @@ Project difficulty: number of lines -> 128, this project is kind of echo server,
 
 our team consist of kinam, junhyung, sangkwon. And each team member takes their own works.
 
-kinam - server sangkwon - contens junhyung - session
+kinam - server sangkwon - contents junhyung - session
