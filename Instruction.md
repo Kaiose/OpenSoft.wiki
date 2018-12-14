@@ -15,3 +15,7 @@ it would be little different(it was made early day and we have chaged a structur
 
 ![](https://github.com/Kaiose/OpenSoft/blob/master/exampleModel.PNG)
 This is a picture we are demonstrating!!!!
+
+[Video Clip](http://kaiose30.tistory.com/85)
+
+
